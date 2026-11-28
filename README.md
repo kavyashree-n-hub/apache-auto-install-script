@@ -79,7 +79,7 @@ curl http://localhost
 ![Log output success](images/cat_apache_setup.log.png)
 
 ### Testing with set -e (Failure Handling)
-![set -e failure test](images/cat apache_setup.log_set-e.png)
+![set -e failure test](images/cat apache_setup.log_set -e.png)
 
 ### Verifying Apache Served Content (curl)
 ![Curl output](images/curl-output.png)
