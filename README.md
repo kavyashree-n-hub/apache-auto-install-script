@@ -76,7 +76,7 @@ curl http://localhost
 ![Script run](images/apache_setup.log.png)
 
 ### Log Output (Success)
-![Log output success](images/cat_apache_setup.log.png)
+![Log output success](images/cat apache_setup.log.png)
 
 ### Testing with set -e (Failure Handling)
 ![set -e failure test](images/cat apache_setup.log_set -e.png)
