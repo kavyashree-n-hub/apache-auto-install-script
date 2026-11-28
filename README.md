@@ -73,16 +73,16 @@ curl http://localhost
 ## Screenshots
 
 ### Script Run
-![Script run](images/apache_setup.log.png)
+![Script run](images/apache_setup_log.png)
 
 ### Log Output (Success)
-![Log output success](images/cat apache_setup.log.png)
+![Log output success](images/cat_apache_setup_log.png)
 
 ### Testing with set -e (Failure Handling)
-![set -e failure test](images/cat apache_setup.log_set -e.png)
+![set -e failure test](images/cat_apache_setup_log_set_e.png)
 
 ### Verifying Apache Served Content (curl)
-![Curl output](images/curl-output.png)
+![Curl output](images/curl_output.png)
 
 ## What I Learned
 
